@@ -1,5 +1,6 @@
 * https://www.youtube.com/watch?v=zduSFxRajkE
 * https://github.com/karpathy/minbpe
+* https://colab.research.google.com/drive/1y0KnCFZvGVf_odSfcNAws6kcDD7HsI0L?usp=sharing
 * https://tiktokenizer.vercel.app/
 
 * 40:30 Tokenizer is a translation layer between raw text and token sequence (can both encode and decode)
